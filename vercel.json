@@ -6,7 +6,11 @@
       "source": "/home",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/vyersoft-labo",
+      "destination": "/news",
+      "permanent": true
     }
   ]
 }
-

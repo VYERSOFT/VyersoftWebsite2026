@@ -642,6 +642,68 @@ a {
   gap: 20px;
 }
 
+.news-list {
+  display: grid;
+  gap: 16px;
+}
+
+.news-entry {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(150px, 0.25fr) minmax(0, 1fr) auto;
+  gap: clamp(24px, 5vw, 70px);
+  padding: clamp(26px, 4vw, 46px);
+  border: 1px solid var(--line);
+  background: var(--ink-soft);
+}
+
+.news-entry.featured-news {
+  border-color: var(--violet);
+  box-shadow: 12px 12px 0 var(--violet-deep);
+}
+
+.news-meta {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 850;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.news-meta span {
+  padding: 5px 8px;
+  background: var(--violet);
+  color: white;
+}
+
+.news-entry h2,
+.news-entry h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(2.1rem, 4vw, 4.4rem);
+  letter-spacing: -0.015em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.news-entry p {
+  max-width: 700px;
+  margin: 15px 0 0;
+  color: var(--muted);
+}
+
+.news-policy {
+  max-width: 760px;
+  margin: 58px auto 0;
+  padding: 28px;
+  border-left: 6px solid var(--acid);
+  background: rgba(150, 255, 67, 0.08);
+}
+
 .contact-card {
   min-height: 390px;
   padding: clamp(28px, 5vw, 58px);
@@ -793,6 +855,11 @@ a {
   .discord-panel,
   .contact-grid,
   .legal-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .news-entry {
+    align-items: start;
     grid-template-columns: 1fr;
   }
 

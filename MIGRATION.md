@@ -4,24 +4,25 @@ The current site is hosted by Squarespace. DNS currently uses Google Domains nam
 
 ## 1. Rebuild and review
 
-- [x] Preserve the main public routes: `/`, `/eyd`, `/gor`, `/vyersoft-labo`, `/contact`.
+- [x] Preserve the useful public routes: `/`, `/eyd`, `/gor`, `/contact`.
+- [x] Replace the empty Labo route with a focused `/news` section and redirect the old URL.
 - [x] Preserve both legal routes: `/eyd/privacy` and `/gor/privacy`.
 - [x] Copy company-owned art into this repository so production does not depend on Squarespace's CDN.
 - [ ] Review copy, store links, art, and mobile layout on the Vercel URL.
-- [ ] Decide whether the empty Labo page stays, changes, or disappears.
+- [x] Remove Labo, the generic blog content treadmill, and the public newsletter signup.
 
 ## 2. Export Squarespace-owned data
 
 Do this before canceling anything:
 
-- [ ] Export the newsletter subscriber list and record the consent/source fields.
-- [ ] Export or manually archive existing blog posts, publication dates, slugs, images, and SEO metadata.
+- [ ] Export and privately archive the newsletter subscriber list and its consent/source fields before canceling Squarespace. Do not re-add a signup form.
+- [ ] Archive existing blog posts, then keep only launches, substantial game updates, and major studio news. Redirect any valuable old slugs.
 - [ ] Record where the current contact form delivers messages.
 - [ ] Record analytics IDs and any conversion pixels worth keeping.
 - [ ] Export or screenshot the complete DNS zone, especially MX, SPF, DKIM, DMARC, verification, and subdomain records.
 - [ ] Download a final archive of all original images and videos.
 
-The replacement intentionally uses direct email and Discord for now. Pick a newsletter provider before re-adding signup; do not silently throw subscribers into a new system.
+The replacement intentionally uses direct email and Discord. The newsletter will not be recreated; keep the export only as a business record unless a future campaign is explicitly approved.
 
 ## 3. Prepare Vercel without moving traffic
 
@@ -53,4 +54,3 @@ Reference: https://vercel.com/docs/domains/set-up-custom-domain
 ## Rollback
 
 Restore the previous apex A records and `www` CNAME from the DNS snapshot. Because mail and nameservers are not changed, rollback is limited to the web records.
-
