@@ -622,6 +622,12 @@ a {
   margin-top: 30px;
 }
 
+.rating-badge {
+  width: 128px;
+  height: auto;
+  margin-top: 28px;
+}
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1028,6 +1034,10 @@ a {
 
   .page-hero {
     min-height: 720px;
+  }
+
+  .page-hero::after {
+    background: linear-gradient(180deg, rgba(9,7,13,.6) 0%, rgba(9,7,13,.88) 55%, rgba(9,7,13,.95) 100%);
   }
 }
 
