@@ -23,7 +23,7 @@ if (menuButton && menu) {
 }
 
 document.querySelectorAll("[data-year]").forEach((node) => {
-  node.textContent = new Date().getFullYear();
+  node.textContent = Math.max(2027, new Date().getFullYear());
 });
 
 (function () {
