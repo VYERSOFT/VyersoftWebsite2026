@@ -35,6 +35,35 @@
       </div>
     </section>
 
+    <!-- NEW TRAILER — ESRB Age-Gated -->
+    <section class="section" id="new-trailer">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">New trailer</p>
+          <h2>Fresh<br>from the<br>forge.</h2>
+        </div>
+        <p>The latest God of Riffs trailer. This content is rated M (Mature 17+) by the ESRB.</p>
+      </div>
+
+      <div class="age-gate" id="age-gate">
+        <h3>Age Verification Required</h3>
+        <p>This content is rated <strong>M (Mature 17+)</strong> by the ESRB.<br>Please enter your date of birth to continue.</p>
+        <form id="age-gate-form">
+          <div class="age-gate-fields">
+            <select id="ag-month" required aria-label="Month"><option value="" disabled selected>Month</option></select>
+            <select id="ag-day" required aria-label="Day"><option value="" disabled selected>Day</option></select>
+            <select id="ag-year" required aria-label="Year"><option value="" disabled selected>Year</option></select>
+          </div>
+          <button type="submit" class="age-gate-submit">Submit</button>
+        </form>
+        <p class="age-gate-msg" id="age-gate-msg"></p>
+      </div>
+
+      <div class="video-frame" id="gated-trailer" style="display:none">
+        <iframe id="gated-iframe" src="" data-src="https://www.youtube.com/embed/RJi1RfBdKFs" title="God of Riffs — New Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
     <section class="section">
       <div class="section-heading"><div><p class="eyebrow">Turn it up to eleven</p><h2>Riff.<br>Wreck.<br>Repeat.</h2></div><p>Chain combos, charge your axes, launch enemies into orbit, and carve your name into high-score history across 20+ tracks. Your neighbors will hear about it.</p></div>
       <div class="feature-grid">
